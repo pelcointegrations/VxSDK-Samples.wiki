@@ -1,4 +1,30 @@
-### Login to a Pelco VideoXpert system
+Table of contents
+=================
+
+  * [Login to a Pelco VideoXpert system](#login-to-a-pelco-videoxpert-system)
+  * [Get devices from a Pelco VideoXpert system](#get-devices-from-a-pelco-videoxpert-system)
+  * [Get devices, and filter results from a Pelco VideoXpert system](#get-devices-and-filter-results-from-a-pelco-videoxpert-system)
+  * [Get datasources from a device](#get-datasources-from-a-device)
+  * [Get an RTSP URI from a datasource](#get-an-rtsp-uri-from-a-datasource)
+  * [Create an Mjpeg datasession](#create-an-mjpeg-datasession)
+  * [Get the current exports on a VideoXpert system](#get-the-current-exports-on-a-videoxpert-system)
+  * [Get the current exports using a filter on a VideoXpert system](#get-the-current-exports-using-a-filter-on-a-videoxpert-system)
+  * [Create and delete exports](#create-and-delete-exports)
+  * [Acquire the ptz controller to initiate ptz actions](#acquire-the-ptz-controller-to-initiate-ptz-actions)
+  * [Get the presets for a specific data source](#get-the-presets-for-a-specific-data-source)
+  * [Get the patterns for a specific data source](#get-the-patterns-for-a-specific-data-source)
+  * [Trigger a preset or pattern](#trigger-a-preset-or-pattern)
+  * [Get existing clips from VideoXpert](#get-existing-clips-from-videoxpert)
+  * [Get existing clips from VideoXpert, filtered by a time range](#get-existing-clips-from-videoxpert-filtered-by-a-time-range)
+  * [Pan, tilt and zoom a datasource](#pan-tilt-and-zoom-a-datasource)
+  * [Situations and Events](#situations-and-events)
+  * [Get a list of Situations from VideoXpert and delete them as necessary](#get-a-list-of-situations-from-videoxpert-and-delete-them-as-necessary)
+  * [Get a filtered list of Situations from VideoXpert and delete them as necessary](#get-a-filtered-list-of-situations-from-videoxpert-and-delete-them-as-necessary)
+  * [Add a new Situation (event type) to VideoXpert](#add-a-new-situation-event-type-to-videoxpert)
+  * [Inject events into VideoXpert](#inject-events-into-videoxpert)
+
+Login to a Pelco VideoXpert system
+==================================
 	#include "VxSdk.h"
 
 	// Init the sdk with your key generated using VxSdkKeyGen.exe
@@ -26,7 +52,8 @@
 		// Unsuccessfully logged in
 	}
 
-### Get devices from a Pelco VideoXpert system
+Get devices from a Pelco VideoXpert system
+==========================================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxSystem system object (see 02-Login.cpp)
@@ -55,7 +82,8 @@
 		delete[] devices.collection;
 	}
 
-### Get devices, and filter results from a Pelco VideoXpert system
+Get devices, and filter results from a Pelco VideoXpert system
+==============================================================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxSystem system object (see 02-Login.cpp)
@@ -94,7 +122,8 @@
 		delete[] devices.collection;
 	}
 
-### Get datasources from a device
+Get datasources from a device
+=============================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxDevice device object (see 03-GetDevices.cpp)
@@ -121,7 +150,10 @@
 		delete[] dataSources.collection;
 	}
 
-### Get an RTSP URI from a datasource
+Get an RTSP URI from a datasource
+=================================
+An example of how to control an RTSP live/recorded stream can be found here: [Example RTSP commands](https://github.com/pelcointegrations/VxSDK-Samples/wiki/Example-RTSP-commands).
+
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxDataSource datasource object (see 05-GetDataSources.cpp)
@@ -146,10 +178,8 @@
 		delete endpoint;
 	}
 
-### Get an RTSP URI
-An example of how to control an RTSP live/recorded stream can be found at https://bitbucket.org/snippets/pelcointegrations/9q6GG/vxsdk-rtsp-commands
-
-### Create an Mjpeg datasession
+Create an Mjpeg datasession
+===========================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxDataSource datasource object (see 05-GetDataSources.cpp)
@@ -186,7 +216,8 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 		dataSession = nullptr;
 	}
 
-### Get the current exports on a VideoXpert system
+Get the current exports on a VideoXpert system
+==============================================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxSystem system object (see 02-Login.cpp)
@@ -215,7 +246,8 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 		delete[] exports.collection;
 	}
 
-### Get the current exports on a VideoXpert system
+Get the current exports using a filter on a VideoXpert system
+=============================================================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxSystem system object (see 02-Login.cpp)
@@ -252,12 +284,9 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 		delete[] exports.collection;
 	}
 
-### Create and delete exports
-	// In VideoXpert exports are created client side and initiated server side, this means the client can start an export and then 
-	// routinely poll the server until it's completed, then download the export.
-
-	// Make sure to get the clips before creating an export so that you know video exists in the time range before attempting to 
-	// export (see 16-GetClips.cpp)
+Create and delete exports
+=========================
+  In VideoXpert exports are created client side and initiated server side, this means the client can start an export and then routinely poll the server until it's completed, then download the export.  Make sure to get the clips before creating an export so that you know video exists in the time range before attempting to export (see 16-GetClips.cpp).
 
 	#include "VxSdk.h"
 
@@ -302,7 +331,8 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 		exportItem = nullptr;
 	}
 
-### Acquire the ptz controller to initiate ptz actions
+Acquire the ptz controller to initiate ptz actions
+==================================================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxDataSource datasource object (see 05-GetDataSources.cpp)    
@@ -328,7 +358,8 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 		}
 	}
 
-### Get the presets for a specific data source
+Get the presets for a specific data source
+==========================================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxPtzController ptzController object (see 12-GetPtzController.cpp)  
@@ -356,7 +387,8 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 		delete[] presets.collection;
 	}
 
-### Get the patterns for a specific data source
+Get the patterns for a specific data source
+===========================================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxPtzController ptzController object (see 12-GetPtzController.cpp)  
@@ -384,7 +416,8 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 		delete[] patterns.collection;
 	}
 
-### Trigger a preset or pattern
+Trigger a preset or pattern
+===========================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxPtzController ptzController object (see 12-GetPtzController.cpp)  
@@ -397,14 +430,11 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 	// Trigger a pattern
 	result = ptzController->TriggerPattern(*pattern);
 
-### Get existing clips from VideoXpert
-	// Getting the clips for a particular datasource tells the client how much recorded video exists for the datasource. For instance 
-	// a clip might exist from Monday to Friday, and another clip from Sunday until the current time. This would indicate that recording 
-	// was interrupted for some reason on friday and wasn't restored until Sunday. 
+Get existing clips from VideoXpert
+==================================
+  Getting the clips for a particular datasource tells the client how much recorded video exists for the datasource. For instance a clip might exist from Monday to Friday, and another clip from Sunday until the current time. This would indicate that recording was interrupted for some reason on friday and wasn't restored until Sunday. 
 
-	// Knowing the date/time of existing recordings is also necessary when a user wants to export a time range, when exporting a time range 
-	// must be selected where video actually exists. It may be faster to make a filtered get clips call if you want to check if recordings 
-	// exist at a specific time (see 16-Filter-GetClips.cpp).
+  Knowing the date/time of existing recordings is also necessary when a user wants to export a time range, when exporting a time range must be selected where video actually exists. It may be faster to make a filtered get clips call if you want to check if recordings exist at a specific time (see 16-Filter-GetClips.cpp).
 
 	#include "VxSdk.h"
 
@@ -433,13 +463,11 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 		delete[] clips.collection;
 	}
 
-### Get existing clips from VideoXpert, filtered by a time range
-	// Getting the clips for a particular datasource tells the client how much recorded video exists for the datasource. For instance 
-	// a clip might exist from Monday to Friday, and another clip from Sunday until the current time. This would indicate that recording 
-	// was interrupted for some reason on friday and wasn't restored until Sunday. 
+Get existing clips from VideoXpert, filtered by a time range
+============================================================
+  Getting the clips for a particular datasource tells the client how much recorded video exists for the datasource. For instance a clip might exist from Monday to Friday, and another clip from Sunday until the current time. This would indicate that recording was interrupted for some reason on friday and wasn't restored until Sunday. 
 
-	// Knowing the date/time of existing recordings is also necessary when a user wants to export a time range, when exporting a time range 
-	// must be selected where video actually exists.
+  Knowing the date/time of existing recordings is also necessary when a user wants to export a time range, when exporting a time range must be selected where video actually exists.  
 
 	#include "VxSdk.h"
 
@@ -478,7 +506,8 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 		delete[] clips.collection;
 	}
 
-### Pan, tilt and zoom a datasource
+Pan, tilt and zoom a datasource
+===============================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxPtzController ptzController object (see 12-GetPtzController.cpp)  
@@ -502,20 +531,18 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 	// Alternatively you can call the convenience method
 	result = ptzController->PtzStop();
 
-### Situations and Events 
-	Understanding how Situations relate to Events can be difficult to comprehend at first, but make sense as you get 
-	familiar with them.
+Situations and Events
+=====================
+  Understanding how Situations relate to Events can be difficult to comprehend at first, but make sense as you get familiar with them.
 
-	Situation - Basically a Situation is an Event type. For instance 'external/pelco/person_crossing_a_line' might be a Situation. A developer could 
-	think of a Situation as a class. The Situation _must_ be in the format of 'external/{company_name}/{situation_type}'
+* **Situation** - Basically a Situation is an Event type. For instance 'external/pelco/person_crossing_a_line' might be a Situation. A developer could think of a Situation as a class. The Situation _must_ be in the format of 'external/{company_name}/{situation_type}'
 
-	Event - An Event is essentially an instance of a Situation. So when someone crosses a line this Event will be associated 
-	with the 'external/pelco/person_crossing_a_line' Situation. A developer could think of an Event as an object of class Situation.
+* **Event** - An Event is essentially an instance of a Situation. So when someone crosses a line this Event will be associated with the 'external/pelco/person_crossing_a_line' Situation. A developer could think of an Event as an object of class Situation.
 
+Note: Cameras are linked to Situations, Events are associated with situations.
 
-	Cameras are linked to Situations, Events are associated with situations.
-
-### Get a list of Situations from VideoXpert and delete them as necessary
+Get a list of Situations from VideoXpert and delete them as necessary
+=====================================================================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxSystem system object (see 02-Login.cpp)
@@ -556,7 +583,8 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 		delete[] situations.collection;
 	}
 
-### Get a filtered list of Situations from VideoXpert and delete them as necessary
+Get a filtered list of Situations from VideoXpert and delete them as necessary
+==============================================================================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxSystem system object (see 02-Login.cpp)
@@ -605,7 +633,8 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 		delete[] situations.collection;
 	}
 
-### Add a new Situation (event type) to VideoXpert
+Add a new Situation (event type) to VideoXpert
+==============================================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxSystem system object (see 02-Login.cpp)
@@ -635,7 +664,8 @@ An example of how to control an RTSP live/recorded stream can be found at https:
 	// Delete the memory allocated in the Default method
 	delete[] situation.snoozeIntervals;
 
-### How to inject events into VideoXpert
+Inject events into VideoXpert
+=============================
 	#include "VxSdk.h"
 
 	// Get a VxSdk::IVxSystem system object (see 02-Login.cpp)
