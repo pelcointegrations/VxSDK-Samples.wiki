@@ -1,6 +1,3 @@
-Table of contents
-=================
-
   * [Login to a Pelco VideoXpert system](#login-to-a-pelco-videoxpert-system)
   * [Get devices from a Pelco VideoXpert system](#get-devices-from-a-pelco-videoxpert-system)
   * [Get devices, and filter results from a Pelco VideoXpert system](#get-devices-and-filter-results-from-a-pelco-videoxpert-system)
