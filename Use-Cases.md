@@ -1,6 +1,6 @@
-  * [Login to a Pelco VideoXpert system](#login-to-a-pelco-videoxpert-system)
-  * [Get devices from a Pelco VideoXpert system](#get-devices-from-a-pelco-videoxpert-system)
-  * [Get devices, and filter results from a Pelco VideoXpert system](#get-devices-and-filter-results-from-a-pelco-videoxpert-system)
+  * [Login to a VideoXpert system](#login-to-a-videoxpert-system)
+  * [Get devices from a VideoXpert system](#get-devices-from-a-videoxpert-system)
+  * [Get devices, and filter results from a VideoXpert system](#get-devices-and-filter-results-from-a-videoxpert-system)
   * [Get datasources from a device](#get-datasources-from-a-device)
   * [Get an RTSP URI from a datasource](#get-an-rtsp-uri-from-a-datasource)
   * [Create an Mjpeg datasession](#create-an-mjpeg-datasession)
@@ -26,7 +26,7 @@
 
     
 
-Login to a Pelco VideoXpert system
+Login to a VideoXpert system
 ==================================
 ```C++
 #include "VxSdk.h"
@@ -56,7 +56,7 @@ else {
 	// Unsuccessfully logged in
 }
 ```
-Get devices from a Pelco VideoXpert system
+Get devices from a VideoXpert system
 ==========================================
 ```C++
 #include "VxSdk.h"
@@ -87,7 +87,7 @@ if(result == VxSdk::VxResult::kInsufficientSize) {
 	delete[] devices.collection;
 }
 ```
-Get devices, and filter results from a Pelco VideoXpert system
+Get devices, and filter results from a VideoXpert system
 ==============================================================
 ```C++
 #include "VxSdk.h"
