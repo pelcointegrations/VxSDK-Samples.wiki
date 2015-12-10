@@ -19,6 +19,12 @@
   * [Get a filtered list of Situations from VideoXpert and delete them as necessary](#get-a-filtered-list-of-situations-from-videoxpert-and-delete-them-as-necessary)
   * [Add a new Situation (event type) to VideoXpert](#add-a-new-situation-event-type-to-videoxpert)
   * [Inject events into VideoXpert](#inject-events-into-videoxpert)
+    
+    
+    
+***
+
+    
 
 Login to a Pelco VideoXpert system
 ==================================
