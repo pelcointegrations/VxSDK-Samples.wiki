@@ -1,10 +1,10 @@
 ### How to setup your environment to work with the Pelco VideoXpert SDK
 
-**Install the VxSdk Installer**
-* This will install two small applications and .zip files for x86 and x64 versions of the VxSdk
-* VxSdk KeyGen - This application must be ran to generate a key, this key will be used to initialize the VxSdk
-* VxSdk Feedback - This application allows the VxSdk user to provide comments on the integration process, good, bad, or otherwise... feedback welcome!
-* The VxSdk sdk itself (headers/libs/dlls) can be found in zip files at "C:\Program Files (x86)\Pelco\VxSdk\Sdk"
+**Install the VxSDK Installer**
+* This will install two small applications and .zip files for x86 and x64 versions of the VxSDK
+* VxSDK KeyGen - This application must be ran to generate a key, this key will be used to initialize the VxSDK
+* VxSDK Feedback - This application allows the VxSDK user to provide comments on the integration process, good, bad, or otherwise... feedback welcome!
+* The VxSDK SDK itself (headers/libs/dlls) can be found in zip files at "C:\Program Files (x86)\Pelco\VideoXpertSDK\SDK"
 
 **Pelco VideoXpert SDK**
 * 32/64 bit architecture.
