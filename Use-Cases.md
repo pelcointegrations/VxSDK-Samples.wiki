@@ -1,3 +1,6 @@
+Contents
+============================
+
   * [Login to a VideoXpert system](#login-to-a-videoxpert-system)
   * [Get devices from a VideoXpert system](#get-devices-from-a-videoxpert-system)
   * [Get devices, and filter results from a VideoXpert system](#get-devices-and-filter-results-from-a-videoxpert-system)
