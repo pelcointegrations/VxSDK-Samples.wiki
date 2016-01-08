@@ -1,3 +1,13 @@
+  * [Start playing an RTSP stream](#start-playing-an-rtsp-stream)
+  * [Start playing recorded video via RTSP](#start-playing-recorded-video-via-rtsp)
+  * [Play a recorded RTSP stream forward at 2x & 4x](#play-a-recorded-rtsp-stream-forward-at-2x--4x)
+  * [Play a recorded RTSP stream in reverse at 2x & 4x](#play-a-recorded-rtsp-stream-in-reverse-at-2x--4x)
+    
+    
+***
+
+    
+
 Start playing an RTSP stream
 ============================
 
@@ -201,7 +211,7 @@ Start playing an RTSP stream
 	User-Agent: LibVLC/2.1.4 (LIVE555 Streaming Media v2014.01.21)
 	Session: 28e302e3-80cf-4107-b33a-45248515b93d
 
-Start playing a recorded video via RTSP
+Start playing recorded video via RTSP
 =======================================
 Before attempting to playback video at an arbitrary time you should ensure video exists at the specified time by ensure a clip exists (See VxSdk Use Cases - 16-GetClips.cpp)
 
