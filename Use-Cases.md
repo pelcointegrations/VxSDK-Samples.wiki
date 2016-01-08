@@ -40,7 +40,7 @@ VxSdk::Utilities::StrCopySafe(loginInfo.ipAddress, "192.168.1.1");
 VxSdk::Utilities::StrCopySafe(loginInfo.username, "admin");
 VxSdk::Utilities::StrCopySafe(loginInfo.password, "admin");
 loginInfo.port = 443;
-loginInfo.ssl = true;
+loginInfo.useSsl = true;
 
 // Attempt to login to the system
 VxSdk::IVxSystem* system = nullptr;
