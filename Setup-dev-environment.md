@@ -2,8 +2,6 @@
 
 **Install the VxSDK Installer**
 * This will install two small applications and .zip files for x86 and x64 versions of the VxSDK
-* VxSDK KeyGen - This application must be ran to generate a key, this key will be used to initialize the VxSDK
-* VxSDK Feedback - This application allows the VxSDK user to provide comments on the integration process, good, bad, or otherwise... feedback welcome!
 * The VxSDK SDK itself (headers/libs/dlls) can be found in zip files at "C:\Program Files (x86)\Pelco\VideoXpertSDK\SDK"
 
 **Development Environment**
