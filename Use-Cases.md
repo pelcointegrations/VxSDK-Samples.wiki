@@ -34,9 +34,6 @@ Login to a VideoXpert system
 ```C++
 #include "VxSdk.h"
 
-// Init the sdk with your key generated using VxSdkKeyGen.exe
-VxSdk::VxInit("Some long key");
-
 // Enter the VideoXpert login information
 VxSdk::VxLoginInfo loginInfo;
 VxSdk::Utilities::StrCopySafe(loginInfo.ipAddress, "192.168.1.1");
@@ -318,7 +315,7 @@ VxSdk::Utilities::StrCopySafe(clips[1].startTime, "2015-09-09T13:10:00Z");
 VxSdk::Utilities::StrCopySafe(clips[1].endTime, "2015-09-09T13:10:30Z");
 
 VxSdk::VxNewExport newExport;
-newExport.format = VxSdk::VxExportFormat::kMp4;
+newExport.format = VxSdk::VxExportFormat::kMkvZip;
 
 // Arbitrary name for the export
 VxSdk::Utilities::StrCopySafe(newExport.name, "My Investigation");
