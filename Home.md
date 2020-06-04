@@ -1,6 +1,8 @@
 VideoXpert SDK Samples Wiki
 ============================
 
+**NOTE: The projects within this repository have been deprecated.  Please use the new examples located here: [[https://github.com/pelcointegrations/VideoXpertSdk-Examples]]**
+
 ### Contents
 
 * [[Setup Dev Environment|Setup-dev-environment]] 
@@ -14,17 +16,16 @@ VideoXpert SDK Samples Wiki
 
 ***
 
-
 ### VideoXpert SDK Info
 
-Pelco by Schneider Electric offers the Pelco VideoXpert Software Development Kit (VideoXpert SDK) to help our development partners write applications that communicate with Pelco products and integrate with non-Pelco products and software. The Pelco VideoXpert SDK handles the interface to VideoXpert, which then communicates with various Pelco devices on behalf of your application.
+Pelco offers the Pelco VideoXpert Software Development Kit (VideoXpert SDK) to help our development partners write applications that communicate with Pelco products and integrate with non-Pelco products and software. The Pelco VideoXpert SDK handles the interface to VideoXpert, which then communicates with various Pelco devices on behalf of your application.
 
 ##### Download
-The VideoXpert SDK can be downloaded from the Pelco Developer Network website:
-[[http://pdn.pelco.com/|http://pdn.pelco.com/]]
+The VideoXpert SDK can be downloaded from the Partner Developer Support website:
+[[https://www.pelco.com/training-support/developer-support/|https://www.pelco.com/training-support/developer-support/]]
 
 ##### Hardware Requirements
-The Pelco VideoXpert SDK requires a Pelco VideoXpert systemwith which to communicate. Other than that there are no hardware requirements, only a recommended minimum configuration.
+The Pelco VideoXpert SDK requires a Pelco VideoXpert system with which to communicate. Other than that there are no hardware requirements, only a recommended minimum configuration.
 
 ###### Recommended Configuration:
 * CPU: Intel Core i7 2.4GHz Quad Core (or greater)
